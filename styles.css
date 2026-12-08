@@ -94,7 +94,9 @@ img {
 }
 
 .header-container {
-    min-height: 85px;
+    min-height: 92px;
+    max-width: 100%;
+    padding: 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -104,16 +106,16 @@ img {
 .logo {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 14px;
     color: var(--brown);
     font-family: 'Playfair Display', serif;
-    font-size: 24px;
+    font-size: 50px;
     font-weight: 500;
 }
 
 .logo img {
-    width: 43px;
-    height: 43px;
+    width: 100px;
+    height: 100px;
     object-fit: contain;
 }
 
@@ -222,7 +224,6 @@ img {
 }
 
 /* SOFÍA - FIN */
-
 
 /* =========================================
    RESPONSIVE - AJUSTES PARA CELULAR
