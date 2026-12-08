@@ -280,3 +280,155 @@ img {
         align-items: flex-start;
     }
 }
+
+
+
+
+/* ==================================================
+   JOHANDER - INICIO
+   Testimonios y carrusel
+================================================== */
+
+.testimonials {
+    background: var(--light-cream);
+    overflow: hidden;
+}
+
+.testimonial-carousel {
+    position: relative;
+    overflow: hidden;
+    padding: 10px 0 40px;
+}
+
+.testimonial-carousel input {
+    display: none;
+}
+
+.testimonial-track {
+    display: flex;
+    width: 200%;
+    transition: transform 0.5s ease;
+}
+
+.testimonial-group {
+    width: 50%;
+    flex: 0 0 50%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 10px;
+}
+
+.testimonial-card {
+    background: var(--white);
+    border: 1px solid #eee8df;
+    padding: 30px;
+    min-height: 235px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.stars {
+    color: #c49a54;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+.testimonial-card > p {
+    color: #766b61;
+    font-size: 13px;
+    margin: 22px 0;
+    font-style: italic;
+}
+
+.testimonial-person {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.testimonial-person img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.testimonial-person h4 {
+    font-size: 15px;
+    margin-bottom: 3px;
+}
+
+.testimonial-person span {
+    color: #968a7e;
+    font-size: 11px;
+}
+
+#testimonios-1:checked ~ .testimonial-track {
+    transform: translateX(0);
+}
+
+#testimonios-2:checked ~ .testimonial-track {
+    transform: translateX(-50%);
+}
+
+.testimonial-controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.testimonial-controls label {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #d8cfc4;
+    cursor: pointer;
+}
+
+#testimonios-1:checked ~ .testimonial-controls label[for="testimonios-1"],
+#testimonios-2:checked ~ .testimonial-controls label[for="testimonios-2"] {
+    background: var(--green);
+    width: 25px;
+    border-radius: 10px;
+}
+
+.testimonial-arrows {
+    position: absolute;
+    right: 10px;
+    top: -45px;
+    display: flex;
+    gap: 8px;
+}
+
+.arrow {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #ded5ca;
+    color: var(--brown);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.arrow:hover {
+    background: var(--brown);
+    color: var(--white);
+}
+
+.arrow-prev {
+    display: none;
+}
+
+#testimonios-2:checked ~ .testimonial-arrows .arrow-next {
+    display: none;
+}
+
+#testimonios-2:checked ~ .testimonial-arrows .arrow-prev {
+    display: grid;
+}
+
+/* JOHANDER - FIN */
