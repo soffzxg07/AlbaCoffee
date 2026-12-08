@@ -432,3 +432,389 @@ img {
 }
 
 /* JOHANDER - FIN */
+
+
+/* ==================================================
+   MELISSA - INICIO
+   Contacto, formulario visual y pie de página
+================================================== */
+
+/* Contacto */
+
+.contact {
+    background: var(--cream);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+}
+
+.contact-content h2 {
+    font-size: clamp(38px, 4vw, 50px);
+    margin-bottom: 22px;
+}
+
+.contact-content > p {
+    color: #81766c;
+    font-size: 14px;
+    max-width: 450px;
+    margin-bottom: 35px;
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.contact-item > i {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--white);
+    color: var(--green);
+    font-size: 18px;
+}
+
+.contact-item h4 {
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.contact-item span {
+    color: #81766c;
+    font-size: 12px;
+}
+
+.contact-form {
+    background: var(--white);
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(60,40,25,0.05);
+}
+
+.contact-form h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.contact-form > p {
+    color: #81766c;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--brown);
+    margin: 14px 0 7px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    border: 1px solid #e7dfd5;
+    background: #fffdf9;
+    padding: 13px;
+    outline: none;
+    font-size: 12px;
+    color: var(--text);
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--green);
+}
+
+.contact-form button {
+    margin-top: 22px;
+    width: fit-content;
+}
+
+/* Footer */
+
+.footer {
+    background: var(--dark-brown);
+    color: var(--white);
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 50px;
+    padding-top: 70px;
+    padding-bottom: 60px;
+}
+
+.footer-logo {
+    color: var(--white);
+    margin-bottom: 20px;
+}
+
+.footer-brand > p {
+    color: #c4b8ac;
+    font-size: 12px;
+    max-width: 250px;
+    margin-bottom: 25px;
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+}
+
+.social-links a {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #806e60;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: var(--green);
+    border-color: var(--green);
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-column h4 {
+    color: var(--white);
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.footer-column a,
+.footer-column p,
+.footer-column span {
+    color: #c4b8ac;
+    font-size: 12px;
+}
+
+.footer-column a:hover {
+    color: var(--white);
+}
+
+.footer-column p {
+    margin-bottom: -10px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #58473b;
+    padding: 20px 0;
+}
+
+.footer-bottom .container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-bottom p,
+.footer-bottom a {
+    color: #c4b8ac;
+    font-size: 11px;
+}
+
+.footer-bottom a:hover {
+    color: var(--white);
+}
+
+/* MELISSA - FIN */
+
+
+/* ==================================================
+   RESPONSIVE - AJUSTES PARA TABLET Y CELULAR
+================================================== */
+
+@media (max-width: 1000px) {
+
+    .navigation {
+        gap: 15px;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .featured-grid,
+    .about-grid,
+    .orders-grid,
+    .contact-grid {
+        gap: 40px;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .testimonial-group {
+        gap: 15px;
+    }
+
+    .testimonial-card {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 760px) {
+
+    .section-padding {
+        padding: 70px 0;
+    }
+
+    .header-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 15px 0;
+    }
+
+    .navigation {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px 22px;
+    }
+
+    .header-button {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 540px;
+    }
+
+    .hero h1 {
+        font-size: 46px;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .featured-grid,
+    .about-grid,
+    .orders-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-image,
+    .about-image {
+        height: 350px;
+    }
+
+    .search-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .testimonial-group {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonial-card:not(:first-child) {
+        display: none;
+    }
+
+    .testimonial-card {
+        min-height: 210px;
+    }
+
+    .testimonial-arrows {
+        top: -42px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-image {
+        height: 240px;
+    }
+
+    .featured-image,
+    .about-image {
+        height: 290px;
+    }
+
+    .about-decoration {
+        right: 0;
+    }
+
+    .orders-card,
+    .contact-form {
+        padding: 25px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 20px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .search-section h2 {
+        font-size: 27px;
+    }
+
+    .search-box button {
+        padding: 12px;
+    }
+}
