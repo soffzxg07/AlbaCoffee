@@ -1,4 +1,3 @@
-
 /* =========================================
    ESTILOS GENERALES
 ========================================= */
@@ -94,9 +93,9 @@ img {
 }
 
 .header-container {
-    min-height: 92px;
-    max-width: 100%;
-    padding: 20px;
+    min-height: 85px;
+    max-width: 1160px;
+    padding: 10px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -106,16 +105,16 @@ img {
 .logo {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 10px;
     color: var(--brown);
     font-family: 'Playfair Display', serif;
-    font-size: 50px;
+    font-size: 38px;
     font-weight: 500;
 }
 
 .logo img {
-    width: 100px;
-    height: 100px;
+    width: 75px;
+    height: 75px;
     object-fit: contain;
 }
 
@@ -135,12 +134,14 @@ img {
     color: #66594e;
     font-size: 13px;
     font-weight: 600;
-    transition: 0.3s;
+    transition: color 0.3s ease;
 }
 
 .navigation a:hover,
 .navigation a.active {
     color: var(--green);
+    text-decoration: underline;
+    text-underline-offset: 6px;
 }
 
 .header-button {
@@ -284,7 +285,7 @@ img {
 
 
 /* ==================================================
-   YAOSIN - INICIO
+   JEAUSTIN - INICIO
    Nosotros, buscador y pedidos
 ================================================== */
 
@@ -457,7 +458,7 @@ img {
     font-weight: 700;
 }
 
-/* YAOSIN - FIN */
+/* JEAUSTIN - FIN */
 
 
 /* ==================================================
@@ -820,6 +821,231 @@ img {
 }
 
 /* MELISSA - FIN */
+
+
+/* ==================================================
+   ANDRÉ - INICIO
+   Beneficios, menú y producto destacado
+================================================== */
+
+/* Base de mis secciones (solo afecta menú y destacado) */
+
+.menu,
+.featured {
+    padding: 95px 0;
+}
+
+.menu .eyebrow,
+.featured .eyebrow {
+    display: block;
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.menu .section-heading {
+    max-width: 650px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.menu .section-heading h2 {
+    font-size: clamp(35px, 4vw, 48px);
+    margin-bottom: 18px;
+}
+
+.menu .section-heading p {
+    color: #81766c;
+    font-size: 14px;
+}
+
+/* Beneficios */
+
+.benefits {
+    background: var(--cream);
+    padding: 45px 0;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.benefit {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.benefit-icon {
+    min-width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    background: var(--white);
+    color: var(--green);
+    border-radius: 50%;
+    font-size: 23px;
+}
+
+.benefit h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.benefit p {
+    color: #81766c;
+    font-size: 12px;
+}
+
+/* Menú */
+
+.menu {
+    background: var(--light-cream);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.menu-card {
+    background: var(--white);
+    border: 1px solid #eee8df;
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(60,40,25,0.08);
+}
+
+.menu-image {
+    height: 200px;
+    position: relative;
+    overflow: hidden;
+}
+
+.menu-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.menu-card:hover .menu-image img {
+    transform: scale(1.06);
+}
+
+.product-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: var(--green);
+    color: var(--white);
+    font-size: 10px;
+    padding: 6px 12px;
+    letter-spacing: 1px;
+}
+
+.menu-info {
+    padding: 22px 18px;
+}
+
+.menu-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.menu-title h3 {
+    font-size: 19px;
+}
+
+.menu-title span {
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.menu-info p {
+    color: #81766c;
+    font-size: 12px;
+    min-height: 40px;
+    margin-bottom: 17px;
+}
+
+.menu-info a {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--brown);
+}
+
+.menu-info a:hover {
+    color: var(--green);
+}
+
+/* Producto destacado */
+
+.featured {
+    background: var(--cream);
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.featured-image {
+    height: 450px;
+    position: relative;
+}
+
+.featured-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.featured-note {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: var(--white);
+    padding: 15px 20px;
+    color: var(--brown);
+    font-size: 12px;
+}
+
+.featured-note i {
+    color: var(--green);
+    margin-right: 7px;
+}
+
+.featured-content h2 {
+    font-size: clamp(35px, 4vw, 48px);
+    margin-bottom: 25px;
+}
+
+.featured-content p {
+    color: #81766c;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.featured-content .btn {
+    margin-top: 15px;
+}
+
+/* ANDRÉ - FIN */
 
 
 /* ==================================================
